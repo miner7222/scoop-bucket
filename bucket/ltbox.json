@@ -1,18 +1,18 @@
 {
-    "version": "3.3.7",
+    "version": "3.3.8",
     "description": "Lenovo tablet firmware, root, and EDL toolkit",
     "homepage": "https://github.com/miner7222/LTBox",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/miner7222/LTBox/releases/download/v3.3.7/LTBox-win_x86_64-v3.3.7.zip",
-            "hash": "60745330abeed58eb523cd09c624118d16f830ac221799061c452684a5173d97",
-            "extract_dir": "LTBox-win_x86_64-v3.3.7"
+            "url": "https://github.com/miner7222/LTBox/releases/download/v3.3.8/LTBox-win_x86_64-v3.3.8.zip",
+            "hash": "ef81b8d0cf1fd58adf91cff3e2a987ed1082363fc6614d97d86db5afe43a0830",
+            "extract_dir": "LTBox-win_x86_64-v3.3.8"
         },
         "arm64": {
-            "url": "https://github.com/miner7222/LTBox/releases/download/v3.3.7/LTBox-win_arm64-v3.3.7.zip",
-            "hash": "0112e2ab67e2d5d835fb339edf39406c797b6d4c125fa2d948271c1bc0339fcb",
-            "extract_dir": "LTBox-win_arm64-v3.3.7"
+            "url": "https://github.com/miner7222/LTBox/releases/download/v3.3.8/LTBox-win_arm64-v3.3.8.zip",
+            "hash": "9e4c7b86857a0cb29b021bf7ac1c4927ee0b0cbb68708b29ec84456259d771e5",
+            "extract_dir": "LTBox-win_arm64-v3.3.8"
         }
     },
     "pre_install": "Set-Content -LiteralPath \"$dir\\ltbox.install-source\" -Value 'scoop' -NoNewline",
